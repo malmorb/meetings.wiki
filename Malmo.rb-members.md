@@ -15,6 +15,7 @@
 # Lars Krantz
 
 * [github/larskrantz](https://github.com/larskrantz)
+* [@larskrantz](https://twitter.com/larskrantz)
 
 # Felix
 
