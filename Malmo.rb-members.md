@@ -6,6 +6,7 @@
 # Olle
 
 * [github/olleolleole](https://github.com/olleolleolle)
+* [@olleolleolle](https://twitter.com/olleolleolle)
 
 # Joel Larsson
 
